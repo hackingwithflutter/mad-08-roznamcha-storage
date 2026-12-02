@@ -1,0 +1,25 @@
+name: roznamcha
+description: "Roznamcha, the course app of Mobile Application Development: step 6, the name and the entries saved on the phone with shared_preferences, so the app still has them after a restart."
+publish_to: 'none'
+version: 0.6.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  dio: ^5.11.1
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  shared_preferences_platform_interface: ^2.4.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/welcome.png
